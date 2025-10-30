@@ -1,0 +1,142 @@
+import { type Category, type Wholesaler, type Product, type Order } from './types';
+
+export const categories: Category[] = [
+  { id: 'c1', name: 'Wearables' },
+  { id: 'c2', name: 'Audio' },
+  { id: 'c3', name: 'Drones' },
+  { id: 'c4', name: 'VR/AR' },
+  { id: 'c5', name: 'Projectors' },
+];
+
+export const wholesalers: Wholesaler[] = [
+  {
+    id: 'w1',
+    name: 'TechSupply Inc.',
+    country: 'USA',
+    logoId: 'wholesaler-logo-1',
+    description: 'Leading supplier of cutting-edge consumer electronics and gadgets. Based in California, we ship globally.',
+    contact: {
+      email: 'sales@techsupply.com',
+      phone: '+1-800-555-0101',
+      address: '123 Tech Drive, Silicon Valley, CA 94000, USA',
+    },
+  },
+  {
+    id: 'w2',
+    name: 'EuroGadgets Co.',
+    country: 'Germany',
+    logoId: 'wholesaler-logo-2',
+    description: 'Your trusted partner for high-quality European electronics. Precision engineering and reliable service from the heart of Europe.',
+    contact: {
+      email: 'contact@eurogadgets.de',
+      phone: '+49-30-555-0202',
+      address: '45 Elektronik-Straße, Berlin, 10115, Germany',
+    },
+  },
+];
+
+export const products: Product[] = [
+  {
+    id: 'p1',
+    name: 'Smartwatch X20',
+    description: 'The Smartwatch X20 features a vibrant AMOLED display, 14-day battery life, GPS tracking, and comprehensive health monitoring. Stay connected and active.',
+    price: 199.99,
+    currency: 'USD',
+    imageIds: ['smartwatch-1', 'smartwatch-2'],
+    categoryId: 'c1',
+    wholesalerId: 'w1',
+    stock: 250,
+  },
+  {
+    id: 'p2',
+    name: 'Wireless Earbuds Pro',
+    description: 'Experience crystal-clear audio with our Wireless Earbuds Pro. Featuring active noise cancellation, a comfortable fit, and up to 30 hours of listening time with the charging case.',
+    price: 89.50,
+    currency: 'USD',
+    imageIds: ['earbuds-1', 'earbuds-2'],
+    categoryId: 'c2',
+    wholesalerId: 'w1',
+    stock: 800,
+  },
+  {
+    id: 'p3',
+    name: '4K Drone Pathfinder',
+    description: 'Capture breathtaking aerial footage with the 4K Drone Pathfinder. Equipped with a 3-axis gimbal, 30-minute flight time, and intelligent flight modes.',
+    price: 499.00,
+    currency: 'USD',
+    imageIds: ['drone-1', 'drone-2'],
+    categoryId: 'c3',
+    wholesalerId: 'w2',
+    stock: 120,
+  },
+  {
+    id: 'p4',
+    name: 'Immersia VR Headset',
+    description: 'Step into new worlds with the Immersia VR Headset. High-resolution displays, a wide field of view, and integrated audio deliver an unparalleled virtual reality experience.',
+    price: 349.99,
+    currency: 'USD',
+    imageIds: ['vr-headset-1', 'vr-headset-2'],
+    categoryId: 'c4',
+    wholesalerId: 'w2',
+    stock: 180,
+  },
+  {
+    id: 'p5',
+    name: 'CinemaBeam Portable Projector',
+    description: 'Turn any space into a cinema with the CinemaBeam. This portable projector offers a bright 1080p picture, built-in battery, and multiple connectivity options.',
+    price: 275.00,
+    currency: 'USD',
+    imageIds: ['projector-1', 'projector-2'],
+    categoryId: 'c5',
+    wholesalerId: 'w1',
+    stock: 300,
+  },
+];
+
+export const orders: Order[] = [
+  {
+    id: 'o1',
+    productId: 'p1',
+    quantity: 50,
+    totalPrice: 9999.50,
+    status: 'Delivered',
+    orderDate: '2024-05-10',
+    customer: { name: 'Retail King', email: 'purchasing@retailking.com' },
+  },
+  {
+    id: 'o2',
+    productId: 'p3',
+    quantity: 10,
+    totalPrice: 4990.00,
+    status: 'Shipped',
+    orderDate: '2024-05-20',
+    customer: { name: 'Gadget Galaxy', email: 'orders@gadgetgalaxy.com' },
+  },
+  {
+    id: 'o3',
+    productId: 'p2',
+    quantity: 200,
+    totalPrice: 17900.00,
+    status: 'Pending',
+    orderDate: '2024-05-25',
+    customer: { name: 'Sound Systems Ltd.', email: 'accounts@soundsystems.com' },
+  },
+  {
+    id: 'o4',
+    productId: 'p5',
+    quantity: 30,
+    totalPrice: 8250.00,
+    status: 'Pending',
+    orderDate: '2024-05-28',
+    customer: { name: 'Retail King', email: 'purchasing@retailking.com' },
+  },
+    {
+    id: 'o5',
+    productId: 'p4',
+    quantity: 25,
+    totalPrice: 8749.75,
+    status: 'Cancelled',
+    orderDate: '2024-05-15',
+    customer: { name: 'Virtual Dreams Inc.', email: 'admin@virtualdreams.com' },
+  },
+];

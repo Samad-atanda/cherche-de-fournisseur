@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "smartwatch-1",
+      "description": "A modern smartwatch on a wrist",
+      "imageUrl": "https://images.unsplash.com/photo-1664219624620-4ff9bfb63b75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzbWFydHdhdGNoJTIwdGVjaG5vbG9neXxlbnwwfHx8fDE3NjE4MTUxNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch technology"
+    },
+    {
+      "id": "smartwatch-2",
+      "description": "Side view of a smartwatch",
+      "imageUrl": "https://images.unsplash.com/photo-1601566638706-67b44e3c7c12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3ZWFyYWJsZSUyMGdhZGdldHxlbnwwfHx8fDE3NjE4MzkwODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wearable gadget"
+    },
+    {
+      "id": "earbuds-1",
+      "description": "Wireless earbuds in their charging case",
+      "imageUrl": "https://images.unsplash.com/photo-1752626058098-4bcc1b618807?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhdWRpbyUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzYxODM5MDg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "audio technology"
+    },
+    {
+      "id": "earbuds-2",
+      "description": "A person wearing wireless earbuds",
+      "imageUrl": "https://images.unsplash.com/photo-1593698054589-8c14bb66d2d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsaXN0ZW5pbmclMjBtdXNpY3xlbnwwfHx8fDE3NjE3OTg1MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "listening music"
+    },
+    {
+      "id": "drone-1",
+      "description": "A 4K drone in mid-flight",
+      "imageUrl": "https://images.unsplash.com/photo-1697994309718-2037ef5e1931?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkcm9uZSUyMGZseWluZ3xlbnwwfHx8fDE3NjE3OTU0NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drone flying"
+    },
+    {
+      "id": "drone-2",
+      "description": "Close-up of a 4K drone's camera",
+      "imageUrl": "https://images.unsplash.com/photo-1625321044351-0ae2483af675?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhZXJpYWwlMjBwaG90b2dyYXBoeXxlbnwwfHx8fDE3NjE4MzkwODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "aerial photography"
+    },
+    {
+      "id": "vr-headset-1",
+      "description": "A person immersed in a VR experience",
+      "imageUrl": "https://images.unsplash.com/photo-1637664067012-241eb64b7675?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dmlydHVhbCUyMHJlYWxpdHl8ZW58MHx8fHwxNzYxNzUwNjY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "virtual reality"
+    },
+    {
+      "id": "vr-headset-2",
+      "description": "Front view of a VR headset",
+      "imageUrl": "https://images.unsplash.com/photo-1622349851524-890cc3641b87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2FtaW5nJTIwdGVjaG5vbG9neXxlbnwwfHx8fDE3NjE4MzkwODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gaming technology"
+    },
+    {
+      "id": "projector-1",
+      "description": "A portable projector displaying an image on a wall",
+      "imageUrl": "https://images.unsplash.com/photo-1724061409979-420a38c25bcc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxob21lJTIwdGhlYXRlcnxlbnwwfHx8fDE3NjE4MzI1MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "home theater"
+    },
+    {
+      "id": "projector-2",
+      "description": "A compact portable projector on a table",
+      "imageUrl": "https://images.unsplash.com/photo-1543910556-bb42a926e975?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwb3J0YWJsZSUyMHByb2plY3RvcnxlbnwwfHx8fDE3NjE4MzIwNzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portable projector"
+    },
+    {
+      "id": "wholesaler-logo-1",
+      "description": "Logo for TechSupply Inc.",
+      "imageUrl": "https://images.unsplash.com/photo-1680530033206-881e0a7e44b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsb2dvJTIwdGVjaHxlbnwwfHx8fDE3NjE3ODY3MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "logo tech"
+    },
+    {
+      "id": "wholesaler-logo-2",
+      "description": "Logo for EuroGadgets Co.",
+      "imageUrl": "https://images.unsplash.com/photo-1697797390887-6ce45f8b37b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsb2dvJTIwZ2FkZ2V0fGVufDB8fHx8MTc2MTgzOTA4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "logo gadget"
+    },
+    {
+      "id": "user-avatar",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjE3ODg3ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    }
+  ]
 }
